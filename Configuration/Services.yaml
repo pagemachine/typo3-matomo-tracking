@@ -29,6 +29,9 @@ services:
 
   Pagemachine\MatomoTracking\Tracking\ActionTracker:
 
+  Pagemachine\MatomoTracking\Tracking\ActionTrackerInterface:
+    alias: 'Pagemachine\MatomoTracking\Tracking\ActionTracker'
+
   Pagemachine\MatomoTracking\Tracking\Typo3ActionFactory:
     decorates: 'Pagemachine\MatomoTracking\Tracking\ActionFactoryInterface'
     arguments:
